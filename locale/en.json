@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Fireworks",
+    "description": "Runs sessions on Fireworks and adds keyless web search and page reading. Set FIREWORKS_API_KEY in Settings > Models or $DSH_HOME/.env; the first run prepares a private Python environment (about 60 MB; Python 3.10+ must already be installed) and, with the default server name, exposes mcp__websearch__search and mcp__websearch__fetch_page."
+  }
+}

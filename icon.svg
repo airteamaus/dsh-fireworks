@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fw-flame" x1="18" y1="29.5" x2="18" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fw-flame)" d="M18 29.5c-5.1 0-8.9-3.5-8.9-8.1 0-3.3 1.9-6 4.2-8.2.4 1.4 1.1 2.5 2.2 3.2.2-3.4 1.6-6.3 4.2-8.7.2 3.4 1.3 5.6 2.8 7.4 1.6 2 3.4 3.9 3.4 6.3 0 4.6-3.8 8.1-7.9 8.1Z"/>
+  <path fill="#fde68a" d="M18 26.5c-2.5 0-4.4-1.7-4.4-4 0-1.7 1-3 2.3-4.2.2.8.6 1.4 1.1 1.9.1-1.6.8-3.1 2-4.2.1 1.6.7 2.7 1.4 3.7.8 1 1.7 2 1.7 3.2 0 2.3-1.9 4.1-4.1 4.1Z"/>
+  <circle cx="27.6" cy="9.2" r="1.5" fill="#fb923c"/>
+  <circle cx="30" cy="14.2" r="1" fill="#fdba74"/>
+  <circle cx="8.4" cy="11" r="1" fill="#fdba74"/>
+</svg>

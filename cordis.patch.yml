@@ -1,0 +1,43 @@
+# Fireworks bundle patch.
+#
+# Applied after the shipped base and Web bundles, and before the profile's own
+# cordis.patch.yml. A row override replaces that row's whole `config`, so each
+# row below restates every field it owns.
+#
+# Inference: register Fireworks as a pi-ai route and make it the default model,
+# so a profile starts without a DeepSeek sign-in or DeepSeek API key.
+- id: agent-default-model
+  config:
+    provider: fireworks
+    model: accounts/fireworks/routers/deepseek-flash-latest
+    reasoningEffort: max
+
+- id: llm-pi-ai
+  config:
+    providers:
+      fireworks:
+        displayName: Fireworks
+        # Resolved per request through the credential store; set it in
+        # Settings > Models or as FIREWORKS_API_KEY in $DSH_HOME/.env.
+        apiKeyEnv: FIREWORKS_API_KEY
+
+# The built-in web_search is served by the DeepSeek Search API on a non-DeepSeek
+# model route and needs a DeepSeek credential. Pin its billing to the API key so
+# a missing key withholds the tool instead of reaching for a sign-in; the
+# bundle's MCP server below provides the keyless replacement.
+- id: web-deepseek-api
+  config:
+    searchBilling: api-key
+    fetchBilling: api-key
+
+# The Host half provisions the bundled Python MCP server and registers it with
+# the profile's MCP manager. When the profile already configures a server with
+# this name, it skips provisioning and registration entirely, so an existing
+# profile setup keeps working instead of exposing duplicate tools.
+- insert:
+    - id: fireworks
+      name: '@local/dsh-fireworks'
+      config:
+        serverName: websearch
+        region: au-en
+        # pythonPath: /usr/local/bin/python3
