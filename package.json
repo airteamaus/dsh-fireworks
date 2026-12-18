@@ -5,6 +5,10 @@
   "type": "module",
   "description": "Fireworks inference and keyless web search with page reading for DeepSeek Harness, without a DeepSeek sign-in or API key.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/airteamaus/dsh-fireworks.git"
+  },
   "engines": {
     "dsh": ">=0.2.2-rc.5"
   },

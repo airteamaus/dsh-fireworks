@@ -5,13 +5,14 @@ DeepSeek account, DeepSeek API key, or DeepSeek sign-in.
 
 ## Install from GitHub
 
-Publish this directory as the root of a Git repository, then add it in
-**Plugins > Add plugin** (or `plugin_manager` `install_bundle`) with a Git
-spec:
+This directory is the package root of
+[`airteamaus/dsh-fireworks`](https://github.com/airteamaus/dsh-fireworks).
+Add it in **Plugins > Add plugin** (or `plugin_manager` `install_bundle`) with
+a Git spec:
 
 ```
-github:<owner>/<repo>
-github:<owner>/<repo>#<commit>
+github:airteamaus/dsh-fireworks
+github:airteamaus/dsh-fireworks#<commit>
 ```
 
 A committed hash is the reproducible choice. The package name (`@local/dsh-fireworks`)
